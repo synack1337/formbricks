@@ -35,7 +35,7 @@
     "scan-translations": "tsx src/scan-translations.ts"
   },
   "dependencies": {
-    "glob": "^13.0.6"
+    "glob": "^14.0.6"
   },
   "devDependencies": {
     "@formbricks/config-typescript": "workspace:*",
